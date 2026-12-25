@@ -1,0 +1,40 @@
+[
+  {
+    "file": "checks/lean/KleinLectures/Grassmann.lean",
+    "declarations": [
+      "KleinLectures.Grassmann.relation",
+      "KleinLectures.Grassmann.chart",
+      "KleinLectures.Grassmann.pairing"
+    ],
+    "book": "Том II, глава 1, § 2. Знак второго слагаемого отношения Плюккера и восстановление двух строк по шести минорам. Для произвольного числа столбцов сумма произведений миноров второго порядка по i < k равна определителю матрицы попарных свёрток.",
+    "limitations": "Тождество над любым коммутативным кольцом. Обратная импликация доказана над полем на карте p₁₂ ≠ 0. Не рассматриваются идеал соотношений и инвариантность произвольных бивекторов.",
+    "passages": [
+      "eq:ii-plucker-coordinates",
+      "eq:ii-plucker-relation",
+      "ii:grassmann"
+    ]
+  },
+  {
+    "file": "checks/lean/KleinLectures/Vectors.lean",
+    "declarations": [
+      "KleinLectures.Vectors.cofactors",
+      "KleinLectures.Vectors.axial"
+    ],
+    "book": "Том II, глава 1, B, § 4. Закон преобразования векторного произведения.",
+    "limitations": "Для матрицы три на три над коммутативным кольцом доказано тождество с транспонированной матрицей. При A Aᵀ = 1 из него выведена формула с множителем det A. Групповая классификация не рассматривается.",
+    "passages": [
+      "eq:ii-b-vector-product"
+    ]
+  },
+  {
+    "file": "checks/lean/KleinLectures/Hamilton.lean",
+    "declarations": [
+      "KleinLectures.Hamilton.bordered"
+    ],
+    "book": "Том I, глава V. Выражение кинетической энергии через окаймленный определитель.",
+    "limitations": "Для конечной квадратной матрицы A над коммутативным кольцом и p = 2Av доказано равенство det([A,p; pᵀ,0]) = −4 det(A) vᵀAv. Книжное выражение для энергии получается при обратимости 4 det(A). Связь между скоростью и импульсом для симметрической формы служит предпосылкой.",
+    "passages": [
+      "i:hamilton-principal"
+    ]
+  }
+]

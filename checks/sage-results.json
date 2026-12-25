@@ -1,0 +1,432 @@
+{
+  "date_utc": "2026-12-25",
+  "system": "SageMath version 10.9, Release Date: 2026-05-04",
+  "content_sha256": "a821aebe2beed4cdfc62aee800152d16977adb47184147bc8c42a77f93722245",
+  "cases": [
+    {
+      "file": "checks/sage/constructions.py",
+      "sha256": "70d9dfd082276adf3bd303c669a330faa87008cf68574505ff8be6ab9970c251",
+      "results": [
+        "ok constructions: 24 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/curves.py",
+      "sha256": "514db267259a2135cb3b034cf183630396737b1d9d7ad25d5aabfd3201b7e018",
+      "results": [
+        "ok curves: 16 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/divergence.py",
+      "sha256": "cebe055a2f0cb401247467aabfee2045a70bf6dd40053f1df06ebb74f2e85507",
+      "results": [
+        "Дивергенция. Свёртка вариации и все десять компонент в размерностях 1–4."
+      ]
+    },
+    {
+      "file": "checks/sage/duality.py",
+      "sha256": "a750a247bb45530577a3d90d0555b5bdbecb4d663d5f04b886f1680ddfcd0456",
+      "results": [
+        "ok duality: 7 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/geometry.py",
+      "sha256": "009c72c7649deb2386539f586752414f99f46f0a985f6ed85f7b250c804ed1e9",
+      "results": [
+        "ok geometry: 12 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/icosahedron.py",
+      "sha256": "c52fd223ba4bc16c4bdfdc92d7507197305fc2ce3c7cd792d6a13623acdc9ace",
+      "results": [
+        "Икосаэдр. Два детерминанта, три формы, обе резольвенты, 6 слоёв, ряд до w¹²."
+      ]
+    },
+    {
+      "file": "checks/sage/invariants.py",
+      "sha256": "1b19927689ef72f474746caabdbb3652f46bedc5309999adb6b5d573758fdf46",
+      "results": [
+        "ok invariants: 8 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/level_seven.py",
+      "sha256": "010f9d333a96035dd0a6087fc7142aa42ea50061e837d53acb77b6bf457a5367",
+      "results": [
+        "Рис. 47. Две группы по 168 камер, склейки [(1, 6), (2, 11), (3, 8), (4, 13), (5, 10), (7, 12), (9, 14)] вершины [[1, 7, 13, 5, 11, 3, 9], [2, 12, 8, 4, 14, 10, 6]]",
+        "Рис. 48. Шесть сторон, 24 камеры и 14 секторов."
+      ]
+    },
+    {
+      "file": "checks/sage/lorentz.py",
+      "sha256": "3f6543b10d8c0e751b671044cb32cc4654ff088abee9f4263d95a1e1b29708bf",
+      "results": [
+        "ok lorentz: 9 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/metric.py",
+      "sha256": "ea880711431442b44b3d27170e12f2432b82b377d3267b6b454fb6e0d3edb3b0",
+      "results": [
+        "n = 2: (13)–(16), свёртки 1 произведений и формы Грама",
+        "n = 3: (13)–(16), свёртки 9 произведений и формы Грама",
+        "n = 4: (13)–(16), свёртки 36 произведений и формы Грама"
+      ]
+    },
+    {
+      "file": "checks/sage/models.py",
+      "sha256": "efe51cbb89f1ea6de7b8edb2aa5bea2429e8476fd6160ae1c10736befab5a5a7",
+      "results": [
+        "ok models: 22 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/modular.py",
+      "sha256": "b6549c1997ba89af0ca995a1d1076919a8c2cfc07eeb9a03db08444bcd62f751",
+      "results": [
+        "Модулярный инвариант. Шесть преобразований, E₄, E₆, Δ, обращение до u^14."
+      ]
+    },
+    {
+      "file": "checks/sage/normal_coordinates.py",
+      "sha256": "a458b21bdfee837db608e7cf3363f744f522436dda4e134f6dbd9d98c1cf30b2",
+      "results": [
+        "Нормальные координаты. Следы и пределы для n от 2 до 6, сферическая нормировка."
+      ]
+    },
+    {
+      "file": "checks/sage/one_sided.py",
+      "sha256": "885e94f8e297ca7d4167afa04ae55d588fe7eb2e24f82869cea6a39d767c5ea7",
+      "results": [
+        "one_sided: 3 identities for the quaternionic remainder"
+      ]
+    },
+    {
+      "file": "checks/sage/polyhedra.py",
+      "sha256": "ef4dbf42e386155819dbda018d7b768343b3c71baf127aef7b15b369e71a7ec2",
+      "results": [
+        "Икосаэдр: 3600 композиций, 5 классов. Тетраэдр: 6 и 3 плоскости."
+      ]
+    },
+    {
+      "file": "checks/sage/potentials.py",
+      "sha256": "35fcd7141ab52c69c25162440378de6f4fcdd0771cdf516e7e4d7e510429b601",
+      "results": [
+        "ok potentials: 37 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i01_foundations.py",
+      "sha256": "a567b024f1dd4d6dd26819fde30c03cb59504dc78e5d9a5821174c84d3e120a1",
+      "results": [
+        "ok proof_i01_foundations: 10 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i01_lattices.py",
+      "sha256": "ec9a107b12957a14d3a3d7cac086f9dab78c8dc1fa18eaf19f3564586b4f4d62",
+      "results": [
+        "ok proof_i01_lattices: 12 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i01_legendre.py",
+      "sha256": "4aa97e346ec7f56fdcbecdf52e381b6aeb9f313e09ba4cd94b0b7cc7fce16cd0",
+      "results": [
+        "ok proof_i01_legendre: 8 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i01_physics.py",
+      "sha256": "67b40f6412e444d27bae510a114f135a364850428cb347bb787d0c1c3b1eec7c",
+      "results": [
+        "ok proof_i01_physics: 13 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i01_pure.py",
+      "sha256": "31426f115536205f9425151f1faed12d85529ed85d4e0728e5c90da240243331",
+      "results": [
+        "ok proof_i01_pure: 1985 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i01_sigma.py",
+      "sha256": "aa4e98a050f9d1931a0d918c110f88997a7f44111a77a3fa88195e05fcc81ad9",
+      "results": [
+        "ok proof_i01_sigma: 7 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i02_affine.py",
+      "sha256": "54fb38839fd6909eb8ad2d6fd09a32883a0cfb213c2aa73da4c037548d3d3dd1",
+      "results": [
+        "ok proof_i02_affine: 36 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i03_geometry.py",
+      "sha256": "138b566ee72b3da62f5d4560f7281b4ab8f5a8a5fc4f51dff8588933affba41c",
+      "results": [
+        "ok proof_i03_geometry: 22 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i04_calculus.py",
+      "sha256": "5cc99d8e1f9dda4952c1ca18a3302f79987428804eb73071c27ea51a52f0c06b",
+      "results": [
+        "ok proof_i04_calculus: 11 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i04_flex_resolvent.py",
+      "sha256": "288b49a3959fbe5a74276491d967f9c4bc87a54e314660f79e9c904ecf88477b",
+      "results": [
+        "ok proof_i04_flex_resolvent: 15 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_classical.py",
+      "sha256": "3b7880f630c0bc6976a8c3f3379ab6330014ca32bda2b013df7a438800dd9751",
+      "results": [
+        "ok proof_i05_classical: 10 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_england.py",
+      "sha256": "255b492b0511dff6579630d97c0ab25a3b1a3b9419aa483990a9ac4a96050258",
+      "results": [
+        "18 checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_hamilton.py",
+      "sha256": "fd31a44d9bf6f4a43ae18d903d0b730a497b75363ea44a9a2f7f06bb4a254d31",
+      "results": [
+        "ok proof_i05_hamilton: 17 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_heat.py",
+      "sha256": "467b7b752954b29001faecb51fd89e63a35f4bfaf9db09fa476d305be4106dc9",
+      "results": [
+        "ok proof_i05_heat: 14 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_helmholtz.py",
+      "sha256": "82756936d813fee2e9c875810b9658e1545cf4df5cd073c6f6c18b51c9e74c27",
+      "results": [
+        "14 checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_jacobi.py",
+      "sha256": "7d5f02f64cc791926b713bce0ec57766811776658eb5d337471022081f049876",
+      "results": [
+        "ok proof_i05_jacobi: 38 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_maxwell.py",
+      "sha256": "d1a95c62143288b656779abd3b6836a739ccd034fde529702370bdf74f6693ce",
+      "results": [
+        "ok proof_i05_maxwell: 28 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_neumann.py",
+      "sha256": "7fe0ca8cb5ad0630e2bcad839d527c4fa2c6f8c51dc1a3b006e165df4f7245eb",
+      "results": [
+        "12 checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_optics.py",
+      "sha256": "4f45cfefeaebb60895793a3f6bfa213a4ba3524a011a6be320aa599cb5813526",
+      "results": [
+        "ok proof_i05_optics: 14 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i05_routh.py",
+      "sha256": "052789d202cbef9de2d34cdc72b15733041c9a43ecf2774e1a5d478fd1e5e634",
+      "results": [
+        "ok proof_i05_routh: 12 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i06_analysis.py",
+      "sha256": "f189031ff888b1a358880de4cba59c0d9aa666d83ccfbd055c4acc29eafad68c",
+      "results": [
+        "ok proof_i06_analysis: 9 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i06_linear.py",
+      "sha256": "d99ae435e49e0e2980c265cd686eb9d1129e81c5c73a6f64cf28dd7945d1360e",
+      "results": [
+        "ok proof_i06_linear: 98 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_canonical.py",
+      "sha256": "b38227a3de478c9dcc7e97813c297891304881e0e0e53e540d3386170a3a776d",
+      "results": [
+        "canonical: 29 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_flexes.py",
+      "sha256": "42116e9743cbd6496439083b8256627572bd416d51505b1afc362fbb0eaf4f63",
+      "results": [
+        "ok proof_i07_flexes: 24 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_function_analogy.py",
+      "sha256": "4b06e8c2c64fba43a435c6714ea3270d49a550a35af01c31a68003c2b1489acc",
+      "results": [
+        "function analogy: 15 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_homogeneous.py",
+      "sha256": "204fb3b08488109227f6d3371c35af372fa6bcee1029255c26e8fd67601b0462",
+      "results": [
+        "homogeneous/RR: 31 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_integral_examples.py",
+      "sha256": "a395cdf2bdee1b390d338aa35f7b63fba1f3b4874b31c2e5ef345390c0f3ae66",
+      "results": [
+        "integral examples: 26 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_monodromy.py",
+      "sha256": "ad2eff31be8014901f49e64f4956b6b42d78fb0328d8398fe6bbe7dbd65d83d2",
+      "results": [
+        "monodromy: 12 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_projection.py",
+      "sha256": "deb58241de7ff985eaa01f901eb997754873685a5b9d913789a3c09666e3cb86",
+      "results": [
+        "projection/adjoint: 37 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_quadric.py",
+      "sha256": "1487258a492e9a94fac1ec1ac13351e8fef8e10604bdd3441e3f72997cf2d069",
+      "results": [
+        "quadric: 32 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_i07_twisted_cubic.py",
+      "sha256": "519306ba2c00c793a5d46709095df20b22c50e29db8b9977fb7a684ca727962c",
+      "results": [
+        "twisted cubic: 10 exact checks passed"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii1_fields.py",
+      "sha256": "feabf0d9523d5cf200bb86f5d790fdb4a6c95e5996f1792f68f1f048eda58170",
+      "results": [
+        "ok proof_ii1_fields: 6 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii1_grassmann.py",
+      "sha256": "4587fbd55614e161b1ca913cec0826794ba6d70eaf745c52b8ddd057e1a21474",
+      "results": [
+        "ok proof_ii1_grassmann: 9 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii1_jacobi.py",
+      "sha256": "bf124022e678ba917646bb96e7c25446763c3985470350cd729a979a8f3b2f18",
+      "results": [
+        "ok proof_ii1_jacobi: 7 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii1_pfaffian.py",
+      "sha256": "0030fce2fd5f4a8d79e0aad04b67537a500df6f5f6597963f23b48021b65ed18",
+      "results": [
+        "ok proof_ii1_pfaffian: 9 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii2_energy_balance.py",
+      "sha256": "0e82f8ed04251262880306aca7c15cf036674440f78b43731670a577cc9d6fb1",
+      "results": [
+        "ok II.2 physical tensor: 4 divergences and 2 energy identities"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii2_quaternion_bivectors.py",
+      "sha256": "ba4051e9d8817b260e25e05023d8f65e935888d0f76c6c465dddb116bd695624",
+      "results": [
+        "ok II.2 quaternion bivectors: 3 exact polynomial identities"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_ii3_curvature_commutator.py",
+      "sha256": "178fc2a677a83f4ffef9e6694648bdc9f8e74ea1a53f248dc086e4adc0a7b927",
+      "results": [
+        "n=2: all 16 commutator coefficients match -C(pr,ks)/2",
+        "n=3: all 81 commutator coefficients match -C(pr,ks)/2",
+        "n=4: all 256 commutator coefficients match -C(pr,ks)/2"
+      ]
+    },
+    {
+      "file": "checks/sage/proof_iweyl.py",
+      "sha256": "ed987b95176c01e45a6a02576219d56195cc8294e68c45791e928c91241c6240",
+      "results": [
+        "ok proof_iweyl: 9 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/quartic.py",
+      "sha256": "0a3240776a915c330833075a4d3cc0bf4893a2925816bf5b6747d9dd1ec5b838",
+      "results": [
+        "Квартика. Степень 168, слои 56×3, 84×2, 24×7."
+      ]
+    },
+    {
+      "file": "checks/sage/quaternions.py",
+      "sha256": "5b1a44a7a9f04d7e17003c5a43fddcf0d1c7e7ab5307addfa9b63655f5e31697",
+      "results": [
+        "ok quaternions: 12 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/schwarzian.py",
+      "sha256": "491ba4cf043286311ccc8bd0ad0dbda5701d904e4b66b638abb9724cee1cd102",
+      "results": [
+        "Уравнение Шварца. Два вывода правой части, шесть перемен аргумента."
+      ]
+    },
+    {
+      "file": "checks/sage/surface.py",
+      "sha256": "ce3b441431b18ec8cea85b2b2a541d06514bea97e84348d215ea38f4047fc7ef",
+      "results": [
+        "ok surface: 14 checks"
+      ]
+    },
+    {
+      "file": "checks/sage/waves.py",
+      "sha256": "75dfd25ee864b9047b08d7d0341a37e51ee1180e9c91eba68ac537b7a51baebe",
+      "results": [
+        "ok waves: 13 checks"
+      ]
+    }
+  ]
+}
