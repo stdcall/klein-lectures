@@ -246,8 +246,10 @@ def build(book=True):
                '--font-path', 'assets/fonts', '--input', 'stage='+CONFIG['stage'],
                CONFIG[key + 'entry'], raw]
         run = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
-        if run.returncode or run.stderr:
-            sys.exit(run.stderr or run.returncode)
+        # Typst also reports package download progress on standard error.
+        sys.stderr.write(run.stderr)
+        if run.returncode or re.search(r'^\s*(?:warning|error):', run.stderr, re.M):
+            sys.exit(run.returncode or 1)
         normalize(raw, pdf, book)
         staging = target.with_suffix('.partial')
         shutil.copyfile(pdf, staging)
